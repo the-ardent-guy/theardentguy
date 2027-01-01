@@ -1,6 +1,7 @@
 # Source and working material, never deploy these publicly
 content/
 .cursor/
+.claude/
 *.docx
 *.pdf
 !assets/Rishabh-Kumar-Resume.pdf

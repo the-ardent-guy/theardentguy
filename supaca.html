@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Supaca: a private network for India's supercar owners</title>
-<meta name="description" content="Supaca is an app for verified supercar owners in India. Clubs post their drives and events there, and members sign up with the car they're bringing. Product case study by Rishabh Kumar.">
+<title>An app for supercar owners that only lets owners in · Supaca</title>
+<meta name="description" content="Supaca is an app where verified supercar owners in India join clubs and sign up for drives with the car they&#x27;re bringing. I designed how it&#x27;s structured and how it looks.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
@@ -17,16 +17,16 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Rishabh Kumar">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Supaca: a private network for India's supercar owners">
-<meta property="og:description" content="Supaca is an app for verified supercar owners in India. Clubs post their drives and events there, and members sign up with the car they're bringing.">
+<meta property="og:title" content="An app for supercar owners that only lets owners in · Supaca">
+<meta property="og:description" content="Supaca is an app where verified supercar owners in India join clubs and sign up for drives with the car they&#x27;re bringing. I designed how it&#x27;s structured and how it looks.">
 <meta property="og:url" content="https://rish.design/supaca.html">
 <meta property="og:image" content="https://rish.design/assets/og/supaca.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Supaca: a private network for India's supercar owners">
+<meta property="og:image:alt" content="An app for supercar owners that only lets owners in · Supaca">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Supaca: a private network for India's supercar owners">
-<meta name="twitter:description" content="Supaca is an app for verified supercar owners in India. Clubs post their drives and events there, and members sign up with the car they're bringing.">
+<meta name="twitter:title" content="An app for supercar owners that only lets owners in · Supaca">
+<meta name="twitter:description" content="Supaca is an app where verified supercar owners in India join clubs and sign up for drives with the car they&#x27;re bringing. I designed how it&#x27;s structured and how it looks.">
 <meta name="twitter:image" content="https://rish.design/assets/og/supaca.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,8 +39,8 @@
 <link rel="stylesheet" href="/assets/notebook.css">
 <link rel="stylesheet" href="/assets/redo.css">
 <link rel="stylesheet" href="/assets/case-extras.css">
+<link rel="stylesheet" href="/assets/cs.css">
 <link rel="stylesheet" href="/assets/supaca.css">
-<link rel="stylesheet" href="/assets/supaca-case.css">
 <script>document.documentElement.setAttribute("data-theme","light");document.documentElement.classList.add("js");</script>
 </head>
 <body class="scase" style="--dot: var(--dot-supaca)">
@@ -64,188 +64,81 @@
     <a href="/#contact">Contact</a>
   </div>
 
+  <main class="cs">
 
-  <header class="head">
-    <p class="eyebrow">Supaca</p>
-    <h1>Supaca: a private network for India's supercar owners</h1>
-    <p class="standfirst">Supaca is an app for verified supercar owners in India. Clubs post their drives and events there, and members sign up for them with the car they're bringing.</p>
-  </header>
+    <header class="cs-top">
+      <p class="cs-eyebrow">Supaca &middot; 2024, 2026</p>
+      <h1>An app for supercar owners that only lets owners in</h1>
+      <p class="cs-sum">Supaca is an app where verified supercar owners in India join clubs and sign up for drives with the car they're bringing. I designed how it's structured and how it looks.</p>
+    </header>
 
-    <dl class="mstrip">
-      <div class="mstrip__i mstrip__i--wide">
-        <dt>My role</dt>
-        <dd>The whole UI/UX and site architecture: home, events, how admins and members interact, and the layers of club features.</dd>
-      </div>
-      <div class="mstrip__i">
-        <dt>Team</dt>
-        <dd>Four to five people. One on outreach and onboarding, two designers including me, and two developers.</dd>
-      </div>
-      <div class="mstrip__i mstrip__i--wide">
-        <dt>Timeline</dt>
-        <dd>Started in 2023 to 2024 at Boit Club. Designed up to UI in 2024, only partly finished. Picked back up and launched in 2025.</dd>
-      </div>
+    <dl class="cs-facts">
+      <div class="is-role"><dt>Role</dt><dd>Lead UI/UX designer. I designed the information architecture and the interface: what goes where, the sign-up for each kind of user, the club dashboard and the event pages. I made the call to cut the app from five kinds of user to three.</dd></div><div class=""><dt>Team</dt><dd>One person on outreach and onboarding, me, a graphic designer and two developers.</dd></div><div class=""><dt>Timeline</dt><dd>I designed the app from 2023 to the end of 2024, when the UI was finished. The project then paused. In 2026 it was built and launched, and I worked with the developers through the build.</dd></div><div class="is-outcome"><dt>Outcome</dt><dd>By December 2026, about 25 of the 80+ owners invited were active, and 3 to 4 real events ran through the app.</dd></div>
     </dl>
 
-    <!-- The screen wall. Twelve screens of the beta on the tilt, each one
-         whole: only the captures that are already phone-shaped are in here,
-         and the long ones keep their scrollable frames further down. -->
-    <figure class="fullbleed mock" role="img"
-            aria-label="Twelve screens from the Supaca beta, laid over each other on a tilt: the landing page, the clubs grid, the three ways in, the home screen, the waitlist, marketplace filters, the RSVP sheet, a club profile, member login, verification pending, starting a club, and a private club.">
-      <div class="mock__stage" aria-hidden="true">
-        <div class="mock__col">
-          <img class="mock__s" src="/assets/media/supaca-w-landing.webp" width="420" height="900" alt="" decoding="async">
-          <img class="mock__s" src="/assets/media/supaca-w-clubs.webp" width="420" height="936" alt="" decoding="async">
-        </div>
-        <div class="mock__col">
-          <img class="mock__s" src="/assets/media/supaca-w-join.webp" width="420" height="900" alt="" decoding="async">
-          <img class="mock__s" src="/assets/media/supaca-w-home.webp" width="420" height="1288" alt="" decoding="async">
-        </div>
-        <div class="mock__col">
-          <img class="mock__s" src="/assets/media/supaca-w-waitlist.webp" width="420" height="944" alt="" decoding="async">
-          <img class="mock__s" src="/assets/media/supaca-w-filters.webp" width="420" height="900" alt="" decoding="async">
-        </div>
-        <div class="mock__col">
-          <img class="mock__s" src="/assets/media/supaca-w-rsvp.webp" width="420" height="900" alt="" decoding="async">
-          <img class="mock__s" src="/assets/media/supaca-w-clubprofile.webp" width="420" height="955" alt="" decoding="async">
-        </div>
-        <div class="mock__col">
-          <img class="mock__s" src="/assets/media/supaca-w-login.webp" width="420" height="900" alt="" decoding="async">
-          <img class="mock__s" src="/assets/media/supaca-w-pending.webp" width="420" height="1125" alt="" decoding="async">
-        </div>
-        <div class="mock__col">
-          <img class="mock__s" src="/assets/media/supaca-w-startclub.webp" width="420" height="892" alt="" decoding="async">
-          <img class="mock__s" src="/assets/media/supaca-w-private.webp" width="420" height="955" alt="" decoding="async">
-        </div>
-      </div>
-    </figure>
+    <figure class="cs-fig cs-hero"><div class="cs-ph" style="--ar: 16 / 9" data-img="hero: landing + club page on phone" role="img" aria-label="Image to come: hero: landing + club page on phone"></div><figcaption>Supaca on a phone: a club’s page, its next drive and who is coming.</figcaption></figure>
 
-  <div class="layout">
-    <nav class="chapters" aria-label="Chapters"></nav>
+<section class="cs-sec" id="clubs-ran-on-whatsapp-groups-and-trust">
+<h2>Clubs ran on WhatsApp groups and trust</h2>
+<p>Supercar owners in India already had clubs, but nothing was built for them. Clubs ran on scattered WhatsApp groups, and there was no way to check who actually owned a car. Drives were organised through forwarded messages, and expensive cars were sold on trust. Many cars also sat parked for weeks because there was nowhere to take them.</p>
+</section>
+<section class="cs-sec" id="we-spoke-to-30-to-40-owners">
+<h2>We spoke to 30 to 40 owners</h2>
+<p>I was creative director at Boit Club, a supercar club, so I spent a lot of time with owners and organisers. The graphic designer and I spoke to between 30 and 40 owners, whose cars and lifestyles were all different.</p>
+<p>From those conversations we wrote five archetypes. They ranged from a collector who wants the rarest cars and no hassle to a first-time buyer worried about a damaged car. We used them to check each screen against the people it was for.</p>
+<p class="cs-kicker">What owners told us</p>
+<ul class="cs-boxes n-5"><li class="cs-box"><p>What other owners think matters more than anything else.</p></li><li class="cs-box"><p>They didn't trust dealers or agents, and buyers worried about damaged cars.</p></li><li class="cs-box"><p>Sellers wanted to sell without the whole scene finding out.</p></li><li class="cs-box"><p>Drives are what bring people back. People new to the scene saw events as their way in.</p></li><li class="cs-box"><p>Clubs already exist, so the app had to bring them in instead of replacing them.</p></li></ul>
+</section>
+<section class="cs-sec" id="i-cut-five-kinds-of-user-down-to-three">
+<h2>I cut five kinds of user down to three</h2>
+<p>The first plan had five kinds of user: explorer, enthusiast, owner, club owner and partner. With explorers and enthusiasts in, the app would have filled up fast with spotters and fans. Owners told us they didn't want an audience.</p>
+<p>I cut it to three: owner, club owner and vendor, with vendors coming later. That meant a smaller app and slower growth, because most people who love supercars can't join. In return, everyone you meet in the app owns a car or runs a club, and that's what makes an owner want to join.</p>
+<figure class="cs-fig cs-wide"><div class="cs-ph" style="--ar: 16 / 9" data-img="older five-package design" role="img" aria-label="Image to come: older five-package design"></div><figcaption>The older design, with the five kinds of user and their prices, before the cut.</figcaption></figure>
+</section>
+<section class="cs-sec" id="each-kind-of-user-gets-a-different-sign-">
+<h2>Each kind of user gets a different sign-up</h2>
+<div class="cs-split"><figure class="cs-fig "><div class="cs-ph" style="--ar: 4 / 5" data-img="owner sign-up form" role="img" aria-label="Image to come: owner sign-up form"></div><figcaption>The owner sign-up: the car, the RC front and back, and insurance.</figcaption></figure><div class="cs-split__text"><p>Sign-up starts by asking what kind of user you are, and the form after that changes.</p><ul class="cs-boxes is-stack"><li class="cs-box"><p><strong>Owners</strong> add their car and upload its registration certificate (RC) and insurance. A person checks these before the app fully opens. Joining is slower because of it, and that's on purpose.</p></li><li class="cs-box"><p><strong>Club owners</strong> add their club and proof that it's real, such as a GST number or the club's Instagram. Adding a car is optional. When we looked at clubs across the country, we found plenty of them are run by people who don't own a supercar.</p></li><li class="cs-box"><p><strong>Vendors</strong> add their business details. They're never asked about a car.</p></li></ul><p>Nobody fills in fields that don't apply to them. An owner is never asked for a GST number, and a vendor is never asked for an RC.</p></div></div>
+</section>
+<section class="cs-sec" id="running-a-club-from-your-own-profile">
+<h2>Running a club from your own profile</h2>
+<div class="cs-split"><figure class="cs-fig "><div class="cs-ph" style="--ar: 4 / 5" data-img="profile with club card" role="img" aria-label="Image to come: profile with club card"></div><figcaption>Your profile with the “You run a club” card that opens the dashboard.</figcaption></figure><div class="cs-split__text"><p>Many club owners own a supercar themselves. Two separate accounts would have split their time in the app in two. So the club dashboard lives inside your own profile. If you run a club, your profile shows a "You run a club" card. It opens the dashboard, where you manage members, events, club settings and offers.</p><p>Your owner badge stays with you and shows under the club's badge. Members can see that the person running the club owns a car too.</p></div></div>
+</section>
+<section class="cs-sec" id="home-opens-on-your-next-drive">
+<h2>Home opens on your next drive</h2>
+<div class="cs-split"><figure class="cs-fig "><div class="cs-ph" style="--ar: 4 / 5" data-img="home tab" role="img" aria-label="Image to come: home tab"></div><figcaption>Home opens on your next drive, then your clubs.</figcaption></figure><div class="cs-split__text"><p>The app has five tabs: Home, Clubs, Events, Market and You. Drives are what bring people back, so Home opens on your next drive and then your clubs. Your garage, your bookings and the club dashboard sit under You, because they're about you and aren't things you browse.</p></div></div>
+</section>
+<section class="cs-sec" id="the-event-page-asks-which-car-you-re-bri">
+<h2>The event page asks which car you're bringing</h2>
+<div class="cs-split"><figure class="cs-fig "><div class="cs-ph" style="--ar: 4 / 5" data-img="RSVP sheet" role="img" aria-label="Image to come: RSVP sheet"></div><figcaption>The RSVP sheet asks one thing: which car are you bringing?</figcaption></figure><div class="cs-split__text"><p>When you RSVP, you pick the car you're bringing. The "Who's coming" list shows each person with their verified badge and a colour tag for their car's brand. Owners cared most about what other owners think, and this list is where they see each other before the drive. It's also the easiest way in for someone new to the scene.</p><p>A club can make an event open to everyone or to members only. Members asked for a live map when we spoke to them. During a drive, everyone who RSVP'd shows on it, so nobody gets left behind.</p></div></div>
+</section>
+<section class="cs-sec" id="nobody-gets-put-in-a-club-they-didn-t-pi">
+<h2>Nobody gets put in a club they didn't pick</h2>
+<p>We could have filled the app on day one by putting every Porsche owner in a city into one Porsche club. We didn't, because real clubs form around an area and around who knows whom. You join a club by choice or with the club owner's approval. Avatars show only initials, and sellers can stay anonymous.</p>
+<figure class="cs-fig cs-wide"><div class="cs-ph" style="--ar: 16 / 9" data-img="private club page + clubs grid" role="img" aria-label="Image to come: private club page + clubs grid"></div><figcaption>A private club. You request to join, and nobody is named.</figcaption></figure>
+</section>
+<section class="cs-sec" id="no-fake-members">
+<h2>No fake members</h2>
+<p>Early on I pointed out that an empty app looks dead. Even so, we agreed never to fake a member, an attendee or a listing to make it look busier.</p>
+</section>
+<section class="cs-sec cs-result" id="what-happened">
+<h2>What happened</h2>
+<p>By December 2026 we had invited more than 80 owners and more than 10 clubs. About 25 owners are active, and more than 10 clubs have registered on their own. Three to four real events were listed in the app, and members signed up for them through it. To get the first clubs going, the first 100 verified owners get their first year free.</p>
+</section>
+<section class="cs-sec cs-reflect" id="what-i-d-do-differently">
+<h2>What I'd do differently</h2>
+<p>Checking every car by hand keeps the app honest, but it also slows down who gets in. About 25 of the 80 owners we invited are active. Before changing anything, I'd find out where the others stopped: at sign-up, while waiting to be verified, or after they got in.</p>
+</section>
 
-    <main class="col">
-
-      <section id="problem">
-        <h2>The problem</h2>
-        <p>Supercar owners in India already had clubs, but no product made for them. Clubs ran on scattered WhatsApp groups. There was no way to check who owned a car. Drives were organised through forwarded messages, expensive cars were sold on trust, and many sat parked for weeks with nowhere to go.</p>
-      </section>
-
-      <section id="research">
-        <h2>How we found out</h2>
-        <p>I was creative director and visual lead at Boit Club, a supercar club. I spent a lot of time with owners and organisers, and our own members were close to us and very open. I also mapped how real clubs control who gets in: open, private, referral-only and women-only.</p>
-        <p>From this we wrote five archetypes, each with their frustrations, goals and the jobs they need done:</p>
-        <ul class="plain principles">
-          <li><b>Xavier, the Collector.</b> Wants the most unique cars, with no hassle.</li>
-          <li><b>Bharath, the Collection Flipper.</b> Goes to events to network, and wants to sell quietly because everyone knows his cars.</li>
-          <li><b>Sameer, the Professional.</b> A CEO who can finally afford a supercar but is new to the lifestyle.</li>
-          <li><b>Vivaan, the Young Gun.</b> 21, wants to stand out, and hates hassle.</li>
-          <li><b>Nico, the Value Seeker.</b> Wants a strong badge at a fair price, and worries about buying a damaged car.</li>
-        </ul>
-        <p>I fixed the structure of the app first, sketched the main flows on paper, and tested the wireframes with owners before any visual design.</p>
-        <figure>
-          <div class="media">
-            <img src="/assets/media/supaca-wireframes.webp" width="1113" height="949" decoding="async"
-                 alt="A Figma canvas of grey wireframes: a club page, the explore-clubs list, home, the owner profile with a fleet and an add-your-car form, a car listing, an accessories listing, an event page, the marketplace, events and chats.">
-          </div>
-          <figcaption data-fig="01">The flows in Figma, still grey, tested before any visual design.</figcaption>
-        </figure>
-      </section>
-
-      <section id="found">
-        <h2>What we found</h2>
-        <p><strong>It's about status and peers.</strong> All five archetypes wanted to stand out among other owners. Four said other people's opinions shape what they do.</p>
-        <p><strong>Trust was the gap.</strong> Bharath didn't want to deal with dealers or agents. Nico was scared of buying a damaged car. Bharath and Sameer both named trust as a deciding factor.</p>
-        <p><strong>Privacy matters.</strong> Bharath wanted to sell without everyone finding out. Owners want to meet other owners, not an audience.</p>
-        <p><strong>Drives bring people back.</strong> Bharath goes to events to network. Sameer wants to experience the lifestyle but doesn't know much about it yet. Members also asked for a way to keep the group together on the road.</p>
-        <p><strong>Clubs already exist.</strong> The product had to bring them in, not replace them.</p>
-      </section>
-
-      <section id="built">
-        <h2>What we built</h2>
-
-        <p><strong>Fewer ways in.</strong> We started with five: explorer, enthusiast, owner, club owner and partner. A social wall would have filled fast with spotters and fans, which owners didn't want. We cut it to three: owner, club owner and vendor. Today only owners and club owners can join; vendors come later. The rule is simple: you're verified, or you're waiting.</p>
-        <figure>
-          <div class="media">
-            <img src="/assets/media/supaca-five-entry-points.webp" width="1071" height="922" decoding="async"
-                 alt="A Figma canvas of the older design: a home screen, a login, password recovery, five onboarding screens, and the five packages that were cut - Explorer free, Enthusiast, Owner, Club Owner and Partner, each with its own monthly price.">
-          </div>
-          <figcaption data-fig="02">The older design, with the five entry points we cut to three.</figcaption>
-        </figure>
-
-        <p><strong>Verifying the car, not just the person.</strong> This is for the trust gap Nico and Bharath described. An owner adds their car and uploads its registration (RC) and insurance. A person reviews every application, and the app stays locked until then. Verified owners get a badge. It's slower to join, on purpose.</p>
-        <div class="d-pair">
-          <figure class="d-shot">
-            <div class="d-frame" tabindex="0" role="group" aria-label="Apply with your car: make, model, RC front and back. Your RC is private, used only to verify ownership. Scroll inside the frame to see the whole screen.">
-              <img src="/assets/media/supaca-d2-apply.webp" width="840" height="4158" decoding="async"
-                   alt="The application form: profile photo, name, email, password, mobile, city and date of birth, then the car's make, model and year, a photo of it, the registration certificate front and back, and insurance, with a note that the RC is private and used only to verify ownership.">
-            </div>
-            <figcaption>Apply with your car: make, model, RC front &amp; back. &ldquo;Your RC is private &mdash; used only to verify ownership.&rdquo;</figcaption>
-            <p class="d-scroll">Scroll inside the frame</p>
-          </figure>
-        </div>
-
-        <p><strong>Nobody gets put in a club they didn't pick.</strong> We could have filled the app on day one by putting every Porsche owner in a city into one Porsche club. We didn't. Real clubs form around an area and who knows whom, so members join by choice or with the club owner's approval. For people like Bharath, privacy comes first: where verified and unverified people meet, nobody's name shows until they choose, and avatars are just initials.</p>
-        <div class="d-pair">
-          <figure class="d-shot">
-            <div class="d-frame">
-              <img src="/assets/media/supaca-d3-private.webp" width="840" height="1910" decoding="async"
-                   alt="A private club page for Bangalore Exotic Owners: a Request to join button where a joined club shows chat, a verified-only badge, no member named, and tabs for about, events, members and feed.">
-            </div>
-            <figcaption>A private club: &ldquo;Request to join&rdquo;, verified-only, nobody named.</figcaption>
-          </figure>
-        </div>
-
-        <p><strong>Clubs run themselves.</strong> Club owners can start or claim a club and decide who gets in. Different clubs get different feature options. Admins approve members and claims.</p>
-        <div class="d-pair">
-          <figure class="d-shot">
-            <div class="d-frame">
-              <img src="/assets/media/supaca-d3-clubs.webp" width="840" height="1872" decoding="async"
-                   alt="The clubs grid: Mumbai Supercar Club, joined, and Bangalore Exotic Owners, private, each with its city, member count and a verified-only badge, over a search field and public, private and my-clubs filters.">
-            </div>
-            <figcaption>Clubs grid &mdash; drawn by area and by who knows whom.</figcaption>
-          </figure>
-        </div>
-
-        <p><strong>Sign up with your car.</strong> Much of the app leads to the event page. Members pick which car they're bringing, and "Who's coming" shows each person with a verified badge and a colour tag for their car's brand. Every archetype cares about standing out among peers, and the lineup is where that happens. For someone new like Sameer, the event page is an easy way in.</p>
-        <div class="d-pair">
-          <figure class="d-shot">
-            <div class="d-frame">
-              <img src="/assets/media/supaca-d4-rsvp.webp" width="840" height="1800" decoding="async"
-                   alt="The RSVP sheet over an event: Bring which car?, with a Lamborghini Urus selected beside a McLaren 720S, and a Confirm, I'm going button.">
-            </div>
-            <figcaption>RSVP asks the only question that matters here: bring which car?</figcaption>
-          </figure>
-          <figure class="d-shot">
-            <div class="d-frame" tabindex="0" role="group" aria-label="Who's coming (9): verified badges, initials, a colour pill per car make. Scroll inside the frame to see the whole screen.">
-              <img src="/assets/media/supaca-d4-event.webp" width="840" height="4856" decoding="async"
-                   alt="The event page for Mumbai Supercar Sunday: date, time, venue and a map, then Who's coming, nine attendees, each an initial with a verified dot and a colour pill naming the car they are bringing.">
-            </div>
-            <figcaption>&ldquo;Who&rsquo;s coming (9)&rdquo; &mdash; verified badges, initials, a colour pill per car make.</figcaption>
-            <p class="d-scroll">Scroll inside the frame</p>
-          </figure>
-        </div>
-
-        <p><strong>A live convoy map.</strong> Members asked for this during the research. During a drive, everyone shows on a live map with their position and speed, so nobody gets left behind.</p>
-
-        <p><strong>A rule against faking it.</strong> Early on I flagged the risk of an empty app, and we agreed never to fake a member, an attendee or a listing.</p>
-      </section>
-
-      <section id="outcome">
-        <h2>What happened</h2>
-        <p>We've invited more than 80 owners and more than 10 clubs. Right now about 25 owners are active, and more than 10 clubs have registered themselves. Three to four real events were listed in the app, and members signed up for them through it. The first 100 verified owners get their first year free.</p>
-      </section>
-
-    </main>
-
-  </div>
+  </main>
 
   <section class="nextp" aria-labelledby="nextLabel">
-    <p class="label nb-note" id="nextLabel">Next &mdash;</p>
+    <p class="label nb-note" id="nextLabel">Next</p>
     <div class="idx">
-      <a class="idx-row" href="/bizotico.html" style="--dot: var(--dot-bizotico)" data-thumb="/assets/media/bizo-band-16x10.webp" aria-label="Bizotico: Designed a distributor's own D2C watch store. E-commerce Designer, 2024.">
+      <a class="idx-row" href="/bizotico.html" style="--dot: var(--dot-bizotico)" data-thumb="/assets/media/bizo-band-16x10.webp" aria-label="Bizotico: Gave watch buyers a reason to skip Amazon. E-commerce Designer, 2024.">
         <span class="idx-row__in">
           <span class="idx-no label u-tab" aria-hidden="true">&rarr;</span>
           <span class="idx-name">Bizotico</span>
-          <span class="idx-line sub">Designed a distributor's own D2C watch store</span>
+          <span class="idx-line sub">Gave watch buyers a reason to skip Amazon</span>
           <span class="idx-role label">E-commerce Designer</span>
           <span class="idx-year label">2024</span>
         </span>

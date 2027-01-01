@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Produsa: a website for people who can't make one</title>
-<meta name="description" content="Produsa builds websites through a chat, on the web or on WhatsApp. You tell it about your business, it asks a few questions, and it designs and builds the site.">
+<title>A website builder that asks before it builds · Produsa</title>
+<meta name="description" content="Produsa builds a small business a website through a chat, on the web or on WhatsApp. I designed how it talks to owners, and I taught its agents how to design.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
@@ -16,16 +16,16 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Rishabh Kumar">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Produsa: a website for people who can't make one">
-<meta property="og:description" content="Produsa builds websites through a chat, on the web or on WhatsApp. You tell it about your business, it asks a few questions, and it designs and builds the site.">
+<meta property="og:title" content="A website builder that asks before it builds · Produsa">
+<meta property="og:description" content="Produsa builds a small business a website through a chat, on the web or on WhatsApp. I designed how it talks to owners, and I taught its agents how to design.">
 <meta property="og:url" content="https://rish.design/produsa.html">
 <meta property="og:image" content="https://rish.design/assets/og/produsa.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Produsa: a website for people who can't make one">
+<meta property="og:image:alt" content="A website builder that asks before it builds · Produsa">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Produsa: a website for people who can't make one">
-<meta name="twitter:description" content="Produsa builds websites through a chat, on the web or on WhatsApp. You tell it about your business, it asks a few questions, and it designs and builds the site.">
+<meta name="twitter:title" content="A website builder that asks before it builds · Produsa">
+<meta name="twitter:description" content="Produsa builds a small business a website through a chat, on the web or on WhatsApp. I designed how it talks to owners, and I taught its agents how to design.">
 <meta name="twitter:image" content="https://rish.design/assets/og/produsa.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,7 +38,7 @@
 <link rel="stylesheet" href="/assets/notebook.css">
 <link rel="stylesheet" href="/assets/redo.css">
 <link rel="stylesheet" href="/assets/case-extras.css">
-<link rel="stylesheet" href="/assets/produsa-case.css">
+<link rel="stylesheet" href="/assets/cs.css">
 <script>document.documentElement.setAttribute("data-theme","light");document.documentElement.classList.add("js");</script>
 </head>
 <body class="pcase" style="--dot: var(--dot-produsa)">
@@ -62,133 +62,88 @@
     <a href="/#contact">Contact</a>
   </div>
 
+  <main class="cs">
 
-  <header class="head">
-    <p class="eyebrow">Produsa</p>
-    <h1>Produsa: a website for people who can't make one</h1>
-    <p class="standfirst">Produsa builds websites through a chat, on the web or on WhatsApp. You tell it about your business, it asks a few questions, and it designs and builds the site.</p>
-  </header>
+    <header class="cs-top">
+      <p class="cs-eyebrow">Produsa &middot; 2026</p>
+      <h1>A website builder that asks before it builds</h1>
+      <p class="cs-sum">Produsa builds a small business a website through a chat, on the web or on WhatsApp. I designed how it talks to owners, and I taught its agents how to design.</p>
+    </header>
 
-    <dl class="mstrip">
-      <div class="mstrip__i mstrip__i--wide">
-        <dt>My role</dt>
-        <dd>Site architecture, UI/UX, training the agents, agentic orchestration, and how the chat behaves. Two developers built the full dev and the pipelines.</dd>
-      </div>
-      <div class="mstrip__i">
-        <dt>Timeline</dt>
-        <dd>February to October 2026. Launched August 2026.</dd>
-      </div>
+    <dl class="cs-facts">
+      <div class="is-role"><dt>Role</dt><dd>Product designer. I designed the onboarding, the studio and how the AI chat behaves, and I shipped those UI changes to production myself. I wrote the agents' skill files, their handoffs and the design guardrails, and I decided what our design judge and test set check.</dd></div><div class=""><dt>Team</dt><dd>One engineer led the build pipelines. I designed the WhatsApp flow and he connected it to the pipeline.</dd></div><div class=""><dt>Timeline</dt><dd>February to October 2026. Launched in August 2026.</dd></div><div class="is-outcome"><dt>Outcome</dt><dd>More than 500 builds and 290 live sites in the first two months.</dd></div>
     </dl>
 
-    <figure class="fullbleed">
-      <div class="media">
-        <video src="/assets/media/produsa-studio.mp4" poster="/assets/media/produsa-studio-poster.webp"
-           width="1280" height="720" muted loop playsinline preload="metadata" data-autoplay
-           aria-label="A walkaround of the Produsa studio. The chat runs down the left, the site builds in the centre, and the build console lists each agent as it finishes."></video>
-      </div>
-      <figcaption data-fig="01">Chat on the left, the site building in the centre.</figcaption>
-    </figure>
+    <figure class="cs-fig cs-hero"><div class="cs-ph" style="--ar: 16 / 9" data-img="studio walkthrough video" role="img" aria-label="Image to come: studio walkthrough video"></div><figcaption>The studio. The chat runs down the left and the site builds in the middle.</figcaption></figure>
 
-  <div class="layout">
-    <nav class="chapters" aria-label="Chapters"></nav>
+<section class="cs-sec" id="nobody-wanted-a-website-for-its-own-sake">
+<h2>Nobody wanted a website for its own sake</h2>
+<p>Before Produsa I ran a design agency for 18 months, and I kept having the same conversation. Someone needed a website and roughly knew what it should say. But every way of getting one was too expensive, too slow or meant learning to code.</p>
+<p>I then spoke to about 40 people from very different kinds of work. They included a 3D designer, several homemakers with side businesses, a cafe and stall owner, people who wanted portfolios, and one corporate buyer.</p>
+<ul class="cs-boxes n-5"><li class="cs-box"><p>They wanted to be taken seriously and to be easy to find. The website was just how they'd get there.</p></li><li class="cs-box"><p>The homemakers had no time to learn a tool and no budget for a freelancer, even for one page. The cafe owner had a paper brochure and just wanted people to find him.</p></li><li class="cs-box"><p>The corporate buyer had paid twice, once for Framer and once for a designer to build on it.</p></li><li class="cs-box"><p>People who tried building with AI got lost because they didn't know what to ask for. One of them said, "AI will take you on a ride if you go in the web-coding direction."</p></li><li class="cs-box"><p>The 3D designer paid about ₹2,500 for a Claude subscription and learned new tools just to avoid a template. We left fully custom creative work out of version one because it slows everything down. But his rule applied to everyone: the result can't look like a template.</p></li></ul>
+<p class="cs-claim">An empty prompt box leads to bad sites, because people don't know what to type. So Produsa had to ask questions, the way a designer interviews a client.</p>
+</section>
+<section class="cs-sec" id="i-put-the-questions-back-before-the-buil">
+<h2>I put the questions back before the build, and it got slower</h2>
+<div class="cs-split"><figure class="cs-fig "><div class="cs-ph" style="--ar: 4 / 5" data-img="onboarding questions screen" role="img" aria-label="Image to come: onboarding questions screen"></div><figcaption>The questions come before the build. Each one is something only the owner knows.</figcaption></figure><div class="cs-split__text"><p>You start by typing what you want. Produsa shows you what it's doing, like researching your field and looking at competitors. Then it asks a few questions only you can answer, such as who your customers are and the one thing a visitor should do. Then you add anything you already have, like a logo, photos or the pages you want. Only after that does it open the studio.</p><p>It didn't start this way. The first version started building straight away and asked the questions later, inside the studio. Fewer steps meant you saw a site sooner. People didn't like it. They felt the site was being made without them.</p><p>When I moved the questions back to before the build, people felt it was their own site. The build takes longer to start now, and I kept it that way.</p></div></div>
+<div class="cs-split"><figure class="cs-fig "><div class="cs-ph" style="--ar: 4 / 5" data-img="WhatsApp flow on a phone" role="img" aria-label="Image to come: WhatsApp flow on a phone"></div><figcaption>On WhatsApp the owner sends a brochure and gets a prototype link back.</figcaption></figure><div class="cs-split__text"><p>Owners who already have a brochure can do all of this on WhatsApp. They send the brochure to the bot and answer the same questions. The bot sends back a prototype link, and then a studio link to edit and publish.</p></div></div>
+</section>
+<section class="cs-sec" id="the-chat-only-says-done-once-the-change-">
+<h2>The chat only says "done" once the change is live</h2>
+<p>Owners can't judge a design, so they believe whatever the chat tells them. I designed the chat around that.</p>
+<ul class="cs-boxes is-2"><li class="cs-box"><p>It only says a change is done once it shows up on the page. In testing, the first version said "done" before anything had changed.</p></li><li class="cs-box"><p>When it has to guess a detail the owner didn't give, it says so and asks before publishing.</p></li><li class="cs-box"><p>It repeats back what you asked for, so a misunderstanding shows up early.</p></li><li class="cs-box"><p>After a change it suggests a next step, for people who don't know what to ask for.</p></li></ul>
+<figure class="cs-fig cs-wide"><div class="cs-ph" style="--ar: 16 / 10" data-img="publish-check chat screenshot" role="img" aria-label="Image to come: publish-check chat screenshot"></div><figcaption>The owner types “publish it”. The chat flags the pricing, hours and WhatsApp number it filled in, and asks first.</figcaption></figure>
+</section>
+<section class="cs-sec" id="a-stuck-progress-bar-looked-like-a-crash">
+<h2>A stuck progress bar looked like a crash</h2>
+<div class="cs-split"><figure class="cs-fig "><div class="cs-ph" style="--ar: 4 / 5" data-img="progress card mid-build" role="img" aria-label="Image to come: progress card mid-build"></div><figcaption>The progress card names the step it is on and moves only when the build does.</figcaption></figure><div class="cs-split__text"><p>A build takes about 15 minutes, which is a long time to watch a screen. In our alpha the progress bar got stuck at 92%, and people assumed the build had crashed.</p><p>I rebuilt it so it only moves when the build does, and it names the step it's on, like "designing the footer". You can also minimise it, or turn on desktop notifications and come back when your site is ready.</p></div></div>
+</section>
+<section class="cs-sec" id="describing-a-photo-to-the-chat-didn-t-wo">
+<h2>Describing a photo to the chat didn't work, so I added an Images button</h2>
+<p>In the studio, the chat is on the left and your site is in the middle. I kept it close to other chat-to-build tools on purpose, so nobody has to learn a new layout to make a website.</p>
+<p>All editing happened through the chat, for text and for images. That worked well for text. It didn't work for images. Most people wanted to swap our photos for their own, and they struggled to tell the chat which picture they meant.</p>
+<p>So I added an Images button. Turn it on and every picture on the site becomes clickable. You click one, replace it from your files, Google Drive or a link, and save.</p>
+<figure class="cs-fig cs-wide"><div class="cs-ph" style="--ar: 16 / 9" data-img="Images mode in the studio" role="img" aria-label="Image to come: Images mode in the studio"></div><figcaption>With Images turned on, every picture on the site can be clicked and replaced.</figcaption></figure>
+</section>
+<section class="cs-sec" id="designs-got-better-when-i-told-the-agent">
+<h2>Designs got better when I told the agents what not to do</h2>
+<p>My agency worked in a fixed order: research, niche, brand, prototype, website. Produsa's agents follow the same order, one agent per step. I could only write them because I had worked this way for 18 months.</p>
+<ul class="cs-boxes is-2"><li class="cs-box"><b>Skill files</b><p>Each agent has a written guide to its job, what it receives, what it passes on and what good work looks like.</p></li><li class="cs-box"><b>Handoffs</b><p>Each agent gives the next one a short brief of what it decided and why, so the next one doesn't have to guess.</p></li></ul>
+<p>We first gave the agents a big library of reference sites, and the designs didn't improve. They improved once I wrote down what each agent must never do and why, with different standards for, say, a bakery and a law firm. Some of the rules:</p>
+<ul class="cs-boxes is-2"><li class="cs-box"><p>Never invent people, reviews, scores or prices. If something is missing, show sample content the owner can replace.</p></li><li class="cs-box"><p>Every phone number or WhatsApp number the owner gives has to appear on the site and work. Never add one they didn't give.</p></li><li class="cs-box"><p>No dark background with gold text unless the business really is nightlife or luxury. Most AI-made sites end up with this look.</p></li><li class="cs-box"><p>No big centred heading followed by three cards and a row of testimonials. Each section has to look different from the one next to it.</p></li></ul>
+</section>
+<section class="cs-sec" id="i-took-one-check-away-from-the-ai-judge">
+<h2>I took one check away from the AI judge</h2>
+<p>After every build, the system takes screenshots on desktop and phone, and an AI scores how distinct, consistent and well made the site looks. The weakest sections go back to be redone. We also kept a fixed set of 20 test businesses, each with true facts. Whenever we changed the agents, we ran all 20 and checked whether the design got better and whether anything got made up. I decided what the judge scores and what the tests check.</p>
+<p>One thing the judge checked was whether the heading on the main photo was readable. It got this wrong a lot. It passed white text on a light photo and failed text that was fine. Across the 20 test businesses, readability scores moved around for no reason, which made the whole test set less useful.</p>
+<p>Readability has a standard, WCAG contrast, and it can be measured exactly. So I took that check away from the AI and replaced it with a rule that measures the real contrast. We also added a dark layer behind text on photos, so headings stay readable on any photo. The AI judge kept the calls that need judgement, like whether a site looks distinct and consistent.</p>
+<figure class="cs-fig cs-wide"><div class="cs-ph" style="--ar: 16 / 8" data-img="before and after contrast" role="img" aria-label="Image to come: before and after contrast"></div><figcaption>The same heading on a light photo, before and after the contrast rule and the dark layer.</figcaption></figure>
+</section>
+<section class="cs-sec" id="what-the-alpha-changed">
+<h2>What the alpha changed</h2>
+<div class="cs-split"><figure class="cs-fig "><div class="cs-ph" style="--ar: 4 / 5" data-img="feedback board" role="img" aria-label="Image to come: feedback board"></div><figcaption>The feedback board inside the product. One post is the build hanging at 92%.</figcaption></figure><div class="cs-split__text"><p>We gave Produsa to 55 to 60 test users from different trades. I watched sessions, and there was a feedback board inside the product. Two problems came up most. One was the stuck progress bar.</p><p>The other was that owners sent their customers the preview link instead of publishing. Now previews lock after ten days, and payment starts ten days after a site goes live.</p></div></div>
+</section>
+<section class="cs-sec cs-result" id="what-happened">
+<h2>What happened</h2>
+<p>In the first two months, owners made more than 500 builds and 290 sites went live. It's too early to say how many will keep paying for hosting.</p>
+</section>
+<section class="cs-sec cs-reflect" id="what-i-d-take-from-it">
+<h2>What I'd take from it</h2>
+<p>I started out trying to remove steps, and the version people liked had more of them. My guess is that when a site has your name on it, you want a say in how it gets made.</p>
+</section>
 
-    <main class="col">
-
-      <section id="problem">
-        <h2>The problem</h2>
-        <p class="lede">Lots of people need a website and can't make one. They know they need it, and often what it should say. But every route asks for something they don't have. Coding needs skill and time. Agencies need money. Website builders need design sense.</p>
-        <p class="claim">And nobody really wanted "a website". They wanted to be taken seriously and found online.</p>
-      </section>
-
-      <section id="research">
-        <h2>How we found out</h2>
-        <p>Before building anything, I had run a design agency for eighteen months. The same conversation kept coming up: someone needed a site, roughly knew what they wanted, and had no way to get it that wasn't too expensive, too slow, or meant learning to code.</p>
-        <p>Then I spoke to about forty people, spread across very different niches: a 3D designer, several homemakers with side businesses, a cafe and stall owner, people who wanted portfolios, and one corporate buyer. I picked different kinds of work on purpose.</p>
-      </section>
-
-      <section id="found">
-        <h2>What we found</h2>
-        <p><strong>A site meant credibility.</strong> Everyone said it differently, but they wanted to look professional and be easy to find.</p>
-        <p><strong>Time and money stopped small owners.</strong> The homemakers had no time to learn web tools and no budget for a freelancer, even for one page. The cafe owner had a paper brochure and just wanted a simple page so people could find him. An agency was way too much for that.</p>
-        <p><strong>Some knew exactly what they wanted.</strong> The corporate buyer paid twice, for Framer and for a designer to build on it. Their problem was getting it built, not deciding what to build.</p>
-        <p><strong>DIY with AI failed on direction.</strong> One person said, "AI will take you on a ride if you go in the web-coding direction." People didn't know what to ask for, so they ended up with a mess.</p>
-        <p><strong>Creatives refused templates.</strong> The 3D designer paid about Rs. 2,500 for a Claude subscription and learned new tools just to avoid a template site. We left fully custom creative work out of the first version, since it pulls against speed. But it set a rule for everyone: the output can't look like a template.</p>
-        <p class="claim">The main lesson: <strong>guide people, don't hand them a blank box.</strong> A blank prompt is where bad sites come from. The product had to act like a good designer interviewing a client.</p>
-      </section>
-
-      <section id="built">
-        <h2>What we built</h2>
-
-        <p><strong>Guided questions.</strong> The owner says what they want in their own words. Then the chat asks a few questions about the business, the audience, and the one thing a visitor should do. It only asks what the owner alone knows. The agents make the design calls.</p>
-
-        <p><strong>WhatsApp, for owners like the cafe owner.</strong> Many small owners already have a brochure or one-pager. They share it on WhatsApp, the bot asks the guided questions, and sends back a prototype link. Then it sends a link to the studio, where they can edit and publish. Very little typing, no code, no agency.</p>
-        <figure>
-          <div class="phone">
-            <video src="/assets/media/produsa-whatsapp.mp4" poster="/assets/media/produsa-whatsapp-poster.webp"
-                   width="720" height="1280" muted loop playsinline preload="metadata" data-autoplay
-                   aria-label="A WhatsApp chat with Produsa. The owner asks for a website for a silver jewellery brand, answers six questions, and a finished site comes back."></video>
-          </div>
-          <figcaption data-fig="02">A few questions in a chat, then a prototype.</figcaption>
-        </figure>
-
-        <p><strong>A build that works like an agency.</strong> The build follows the order my agency worked in: research, niche, brand design, prototype, website. Each step is an agent that checks its work before passing it on.</p>
-        <figure>
-          <div class="media">
-            <img src="/assets/media/produsa-agents.webp" width="840" height="544" decoding="async"
-                 alt="The build console under the site preview. Research and brand, Features and copy, Architecture, and Design and visuals are each marked done.">
-          </div>
-          <figcaption data-fig="03">Each step is an agent, and it checks its work before it hands off.</figcaption>
-        </figure>
-
-        <p><strong>Telling the agents what not to do.</strong> We first thought a huge library of references would make designs more unique. It didn't. Designs got better when we told the agents what NOT to do: guardrails, constraints, and the character of each niche. A bakery and a corporate firm get held to different standards. That's what keeps sites from looking like templates.</p>
-
-        <p><strong>A chat that tells the truth.</strong> Owners can't judge a design, so they believe the chat. In testing, the first version said changes were done before they showed up on the page. Now it only confirms a change once it's live. It gives people something to watch while the site builds, says when a step is slow, and treats a failed step as a normal part of the process. Work is always saved.</p>
-        <figure>
-          <div class="media">
-            <img src="/assets/media/produsa-chat-questions.webp" width="798" height="348" decoding="async"
-                 alt="The Produsa chat. The owner types publish it; instead of shipping, the assistant says it wants to check first, flags the placeholder details it filled in (pricing, hours, a WhatsApp number) that might be wrong, and asks whether to publish or update first. A built grooming site, Paws and Whiskers Kochi, shows in the preview.">
-          </div>
-          <figcaption data-fig="04">It won't publish blind: it flags the details it guessed and asks before shipping.</figcaption>
-        </figure>
-        <figure>
-          <div class="media">
-            <img src="/assets/media/produsa-chat.webp" width="1078" height="858" decoding="async"
-                 alt="The Produsa chat with the build in progress. The orchestrator card shows about 20 percent, roughly 16 minutes, and lists each step as it finishes: build started, polishing details, tightening the brief, brief locked.">
-          </div>
-          <figcaption data-fig="05">Every step named, nothing confirmed before it is live.</figcaption>
-        </figure>
-
-        <p><strong>Fixes from the alpha.</strong> We gave the product to 55 to 60 test users from different trades. I watched sessions, and a feedback board sat inside the product. Two problems came up most. The progress bar stuck at 92%, so now it follows the real build and says what it's doing. And owners sent customers the preview link instead of publishing. Now previews lock after ten days, and payment starts ten days after a site goes live.</p>
-        <figure>
-          <div class="media">
-            <img src="/assets/media/produsa-feedback-board.webp" width="781" height="730" decoding="async"
-                 alt="The feedback board inside Produsa: a form to post a feature idea, bug or general note, with the top posts below. One asks for a website preview in the studio; one reports the build hanging at 92 percent.">
-          </div>
-          <figcaption data-fig="06">The feedback board. One post is the build hanging at 92%.</figcaption>
-        </figure>
-
-        <p><strong>Tokens, not a fixed plan.</strong> Building, editing and hosting all cost tokens. The first site is free with 15 tokens. After that, a build costs 10 and hosting costs 10 a month. The balance shows in the chat, so owners see the cost before they act.</p>
-      </section>
-
-      <section id="results">
-        <h2>What happened</h2>
-        <p>In the first two months after launch, owners made 500+ builds and 290 sites went live. Owners have started paying to keep their sites hosted.</p>
-      </section>
-
-    </main>
-
-  </div>
+  </main>
 
   <section class="nextp" aria-labelledby="nextLabel">
-    <p class="label nb-note" id="nextLabel">Next &mdash;</p>
+    <p class="label nb-note" id="nextLabel">Next</p>
     <div class="idx">
-      <a class="idx-row" href="/supaca.html" style="--dot: var(--dot-supaca)" data-thumb="/assets/media/supaca-hero.webp" aria-label="Supaca: Designing trust for a private network of supercar owners. Lead UI/UX Designer, 2023 to 2024.">
+      <a class="idx-row" href="/supaca.html" style="--dot: var(--dot-supaca)" data-thumb="/assets/media/supaca-hero.webp" aria-label="Supaca: An app for supercar owners that only lets owners in. Lead UI/UX Designer, 2024, 2026.">
         <span class="idx-row__in">
           <span class="idx-no label u-tab" aria-hidden="true">&rarr;</span>
           <span class="idx-name">Supaca</span>
-          <span class="idx-line sub">Designing trust for a private network of supercar owners</span>
+          <span class="idx-line sub">An app for supercar owners that only lets owners in</span>
           <span class="idx-role label">Lead UI/UX Designer</span>
-          <span class="idx-year label">2023&ndash;2024</span>
+          <span class="idx-year label">2024, 2026</span>
         </span>
       </a>
     </div>
