@@ -2,16 +2,16 @@
 
 Produsa lets small businesses and service providers get their own website by chatting, on the web or on WhatsApp, without hiring anyone or learning a tool. I designed the product and shipped most of its interface to production myself, working with coding agents.
 
-- **Role:** Product designer, leading UI/UX and product design. I designed the onboarding, the studio, how the chat behaves and the WhatsApp conversation, and shipped those UI changes to production myself. I wrote the agents' skill files, handoffs and design guardrails, and set what our design judge and test set check.
-- **Team:** Five people, including me, a graphic designer, an AI engineer and a full-stack developer. I designed the WhatsApp flow and the engineers connected it to the pipeline.
-- **Timeline:** Built from February 2026, then opened to owners gradually in October and November 2026.
+- **Role:** Product designer, leading UI/UX and product design. I designed the onboarding, the studio, the chat's behaviour and the WhatsApp conversation, and shipped those changes to production. I wrote the agents' skill files and design rules, and set what our design judge and test set check.
+- **Team:** Five people: the founder, me, a graphic designer, an AI engineer and a full-stack developer.
+- **Timeline:** Built from February 2026 and launched gradually in October and November 2026.
 - **Constraints:** A build takes about 15 minutes, and every edit in the studio costs the owner tokens. On WhatsApp we could only send messages, so progress had to be told in words and editing had to move to the studio.
 - **Outcome:** 455 owners have made 620 builds, and 295 of them have published their site, close to two in three.
 - **Live:** [produsa.app](https://produsa.app)
 
 Key decisions:
 - Asked owners four or five questions before building, though it made the build start later.
-- Made the progress bar move in four real stages, and made the chat confirm a change only once it's live.
+- Made progress and the chat report only what had happened on the page.
 - Wrote rules for what the agents must never do, and moved one check from the AI judge to a fixed rule.
 
 ## Small businesses needed a website without hiring anyone
@@ -22,11 +22,11 @@ I ran a design agency for 18 months before Produsa, and most people who came to 
 - **Lost in AI builders.** People who had tried AI builders didn't know what to ask for. One told me, "AI will take you on a ride if you go in the web-coding direction."
 - **No templates.** A 3D designer paid about ₹2,500 for a Claude subscription because he refused to use a template. We left fully custom creative work out of version one, because it slows every build down, but his rule became a rule for everyone: nothing Produsa makes can look like a template.
 
-That convinced me an empty prompt box would produce weak, generic sites, so Produsa had to interview the owner the way a designer interviews a client.
+The pattern I took from these conversations was that owners knew their business well but couldn't describe a website, so an empty prompt box would get one vague line and return a generic page. Produsa had to interview the owner the way a designer interviews a client, and then build from the answers.
 
-## I designed with agents and shipped to production
+## I designed with coding agents and shipped to production
 
-For each screen I drew a low-fidelity wireframe, had coding agents build the first visual design from it, and then reworked that design myself in code until it was right. I set up the visual language the agents worked within, so new screens stayed consistent with the old ones. Most of the interface changes in this case study I made, tested and pushed to production myself.
+For each screen I drew a low-fidelity wireframe, had coding agents build the first visual design from it, and then reworked that design in code until it was right. The early studio carried the marks of what AI tools usually produce, in the layout and in the copy. Much of my work was taking those out and tightening what stayed, inside a visual language I set up so new screens matched the old ones. Most of the interface changes in this case study I made, tested and pushed to production myself.
 
 ### What we changed after the alpha
 
@@ -38,11 +38,11 @@ On the first working version, a teammate and I ran an alpha with 40 to 45 owners
 
 The first version started building the moment an owner typed a prompt and asked its questions later in the studio, so owners spent edit after edit, and tokens with each one, fixing details the build had guessed. I moved the questions in front of the build because every answer the pipeline has up front makes the first draft more personal, and every edit it saves the owner is tokens they keep.
 
-The questions came from the discovery sessions I used to run with agency clients. We cut them from seven or eight to four or five, keeping only those that steer what the site says and lists or how it looks and feels.
+The questions came from the discovery sessions I used to run with agency clients. We cut them from seven or eight to four or five, keeping only those that steer what the site says and lists or how it looks and feels. Nearly everyone who starts the questions finishes them. The build now starts later, a cost I kept for the results described at the end.
 
-Nearly everyone who starts the questions finishes them.
+## The same interview runs on WhatsApp
 
-Owners with a brochure can start on WhatsApp instead, where I designed which questions the bot asks and how each reads in a chat, and we ran it through AiSensy. While the site builds, the bot sends updates such as "researching your niche", then a prototype link and a studio link for editing, since a chat can't show a site being edited. The studio opens with an account already made from their WhatsApp number and the build waiting in it.
+Owners with a brochure can start on WhatsApp instead. I designed which questions the bot asks and how each one reads in a chat, and we ran it through AiSensy. While the site builds, the bot sends updates such as "researching your niche", then a prototype link and a studio link for editing, since a chat can't show a site being edited. The studio opens with an account already made from the owner's WhatsApp number and the build waiting in it, so nobody has to sign up halfway through.
 
 ## The progress bar moves in four real stages
 
@@ -72,9 +72,9 @@ Some owners were sending customers the preview link instead of publishing, which
 
 ## Designs improved once I told the agents what not to do
 
-The first pipeline had 10 to 12 agents and builds took too long. We then merged their skills into four or five agents, one for each step of the order my agency worked in: research, niche, brand, prototype and website. A single agent couldn't hold every step's instructions and checks. I wrote each agent's skill file and the short brief it hands the next one, saying what it decided and why.
+The first pipeline had 10 to 12 agents and builds took too long. We merged their skills into four or five agents, one for each step of the order my agency worked in: research, niche, brand, prototype and website. A single agent couldn't hold every step's instructions and checks. I wrote each agent's skill file and the short brief it hands the next one, saying what it decided and why.
 
-We still keep a large library of reference sites and templates for the agents. The designs only started to improve, though, once I wrote down what each agent must never do, with different standards for a bakery and a law firm. Some of the rules:
+We still keep a large library of reference sites and templates for the agents. The designs only started to improve, though, once I wrote down what each agent must never do, with different standards for a bakery and a law firm. Several rules target the same AI habits I had removed from the studio.
 
 - **Facts.** Never invent people, reviews, scores or prices; show sample content the owner can replace.
 - **Numbers.** Every phone or WhatsApp number the owner gives must appear and work. Never add a number the owner didn't give.
