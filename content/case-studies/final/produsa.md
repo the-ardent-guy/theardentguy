@@ -29,7 +29,7 @@ That quote about AI taking you on a ride, and the people who had given up on oth
 
 ## I moved the questions before the build and kept the slower version
 
-The first version started building the moment someone typed a prompt and asked its questions later, inside the studio, which meant people saw a site sooner. In my sessions, though, owners treated that first site as something made without them, and they spent their first edits correcting basics that a single question would have settled. [TODO: one thing an owner said, or a count of sessions where this happened]
+The first version started building the moment someone typed a prompt and asked its questions later, inside the studio, which meant people saw a site sooner. In my sessions, though, owners treated that first site as something made without them, and several said so in the sessions. [TODO: one thing an owner said, or a count of sessions where this happened]
 
 Now owners answer a few questions before anything is built, such as who their customers are and the one thing a visitor should do, and then add whatever they already have, like a logo or their own photos. While they answer, Produsa shows the research it is doing on their field and their competitors. The build starts later than before, and I kept it that way because owners were more willing to stay with a site they had helped shape. [TODO: share of owners who finish the questions]
 
@@ -54,7 +54,7 @@ My read from the alpha sessions was that most owners didn't feel able to judge a
 
 ## The progress bar follows the real build
 
-A build takes about 15 minutes, which is a long time to watch a screen, and when the bar stuck at 92% people assumed the build had crashed and left. I rebuilt it so it moves only when the build does and names the step it's on, such as "designing the footer". Owners can also minimise it or turn on a desktop notification and come back when the site is ready.
+A build takes about 15 minutes, which is a long time to watch a screen, and when the bar stuck at 92% people assumed the build had crashed. I rebuilt it so it moves only when the build does and names the step it's on, such as "designing the footer". Owners can also minimise it or turn on a desktop notification and come back when the site is ready.
 
 ## An Images button for the edit chat couldn't handle
 
