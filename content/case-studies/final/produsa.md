@@ -10,7 +10,7 @@ Produsa lets small businesses and service providers get their own website by cha
 - **Live:** [produsa.app](https://produsa.app)
 
 Key decisions:
-- Asked owners four or five questions before building, though it made the build start later.
+- Asked owners five or six questions before building, though it made the build start later.
 - Made progress and the chat report only what had happened on the page.
 - Wrote rules for what the agents must never do, and moved one check from the AI judge to a fixed rule.
 
@@ -38,7 +38,7 @@ On the first working version, a teammate and I ran an alpha with 40 to 45 owners
 
 The first version started building the moment an owner typed a prompt and asked its questions later in the studio, so owners spent edit after edit, and tokens with each one, fixing details the build had guessed. I moved the questions in front of the build because every answer the pipeline has up front makes the first draft more personal, and every edit it saves the owner is tokens they keep.
 
-The questions came from the discovery sessions I used to run with agency clients. We cut them from seven or eight to four or five, keeping only those that steer what the site says and lists or how it looks and feels. Nearly everyone who starts the questions finishes them. The build now starts later, a cost I kept for the results described at the end.
+The questions came from the discovery sessions I used to run with agency clients. We cut them from seven or eight to five or six, keeping only those that steer what the site says and lists or how it looks and feels. Nearly everyone who starts the questions finishes them. The build now starts later, a cost I kept for the results described at the end.
 
 ## The same interview runs on WhatsApp
 
