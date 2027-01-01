@@ -238,3 +238,8 @@
   .cs-facts .is-outcome.has-live { grid-column: 1 / -1; }
   .cs-facts .is-live { grid-column: 1 / -1; }
 }
+
+/* constraints: a full-width row in the facts strip */
+.cs-facts .is-constraints { grid-column: 1 / -1; }
+.cs-facts .is-constraints dd { max-width: 60rem; }
+.cs-todo { background: #FFF1B8; color: inherit; padding: 0 .2em; border-radius: 3px; }
