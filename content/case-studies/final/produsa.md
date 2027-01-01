@@ -1,6 +1,6 @@
 # A website builder that asks before it builds
 
-Produsa builds a small business a website through a chat, on the web or on WhatsApp. I designed how it talks to owners and taught its agents to design.
+Produsa lets small businesses and service providers get their own website by chatting, on the web or on WhatsApp, without hiring anyone or learning a tool. I designed the product and shipped most of its interface to production myself, working with coding agents.
 
 - **Role:** Product designer, leading UI/UX and product design. I designed the onboarding, the studio, how the chat behaves and the WhatsApp conversation, and shipped those UI changes to production myself. I wrote the agents' skill files, handoffs and design guardrails, and set what our design judge and test set check.
 - **Team:** Five people, including me, a graphic designer, an AI engineer and a full-stack developer. I designed the WhatsApp flow and the engineers connected it to the pipeline.
@@ -14,21 +14,25 @@ Key decisions:
 - Made the progress bar move in four real stages, and made the chat confirm a change only once it's live.
 - Wrote rules for what the agents must never do, and moved one check from the AI judge to a fixed rule.
 
-## Nobody wanted a website for its own sake
+## Small businesses needed a website without hiring anyone
 
-I ran a design agency for 18 months before Produsa. Most people who came to us already knew what their site should say, but a freelancer cost more than they could spend and the tools they tried expected them to write code. I then spoke to about 40 people, from homemakers with side businesses to a cafe owner and a corporate buyer.
+I ran a design agency for 18 months before Produsa, and most people who came to us already knew what their site should say, but a freelancer cost more than they could spend and the tools they tried expected them to write code. I then spoke to about 40 people, from homemakers with side businesses to a cafe owner and a corporate buyer.
 
-- **No time, no budget.** The homemakers had no time to learn a tool and no money for a freelancer, even for a single page. The cafe owner had a paper brochure and only wanted people nearby to find him.
-- **Lost in AI builders.** People who had tried building with AI didn't know what to ask for, and one of them told me, "AI will take you on a ride if you go in the web-coding direction."
+- **No time, no budget.** The homemakers had no time to learn a tool and no money for a freelancer, even for a single page.
+- **Lost in AI builders.** People who had tried AI builders didn't know what to ask for. One told me, "AI will take you on a ride if you go in the web-coding direction."
 - **No templates.** A 3D designer paid about ₹2,500 for a Claude subscription because he refused to use a template. We left fully custom creative work out of version one, because it slows every build down, but his rule became a rule for everyone: nothing Produsa makes can look like a template.
 
 That convinced me an empty prompt box would produce weak, generic sites, so Produsa had to interview the owner the way a designer interviews a client.
+
+## I designed with agents and shipped to production
+
+For each screen I drew a low-fidelity wireframe, had coding agents build the first visual design from it, and then reworked that design myself in code until it was right. I set up the visual language the agents worked within, so new screens stayed consistent with the old ones. Most of the interface changes in this case study I made, tested and pushed to production myself.
 
 ### What we changed after the alpha
 
 ## We tested the first version with 40 to 45 owners
 
-Once a first working version existed, a teammate and I ran an alpha with 40 to 45 owners: cafe owners, home bakers, other small businesses and a few companies that needed a one- or two-page site. We watched their sessions and read their posts on a feedback board inside the product, and two changes came straight out of it.
+On the first working version, a teammate and I ran an alpha with 40 to 45 owners: cafe owners, home bakers, other small businesses and a few companies that needed a one- or two-page site. We watched their sessions and read their posts on a feedback board inside the product, and two changes came straight out of it.
 
 ## I moved the questions before the build and kept the slower version
 
@@ -36,9 +40,9 @@ The first version started building the moment an owner typed a prompt and asked 
 
 The questions came from the discovery sessions I used to run with agency clients. We cut them from seven or eight to four or five, keeping only those that steer what the site says and lists or how it looks and feels.
 
-Nearly everyone who starts the questions finishes them. On our analytics board, owners who answered them asked the chat for fewer changes afterwards and reached a finished site faster than owners who had built from a single line.
+Nearly everyone who starts the questions finishes them.
 
-Owners with a brochure can start on WhatsApp instead, where I designed which questions the bot asks and how each reads in a chat, and we ran it through AiSensy. While the site builds, the bot sends updates such as "researching your niche", then a prototype link and a studio link for editing, since a chat can't show a site being edited.
+Owners with a brochure can start on WhatsApp instead, where I designed which questions the bot asks and how each reads in a chat, and we ran it through AiSensy. While the site builds, the bot sends updates such as "researching your niche", then a prototype link and a studio link for editing, since a chat can't show a site being edited. The studio opens with an account already made from their WhatsApp number and the build waiting in it.
 
 ## The progress bar moves in four real stages
 
@@ -62,13 +66,13 @@ Owners could always change images through the chat. After launch we found 7 or 8
 
 ## Previews lock after ten days
 
-Some owners were sending customers the preview link instead of publishing, which left their real site unpublished and unpaid for. We made previews lock after ten days, with payment starting ten days after a site goes live. Fewer owners published after the lock, but the owners who did publish started paying the monthly fee to keep their site up.
+Some owners were sending customers the preview link instead of publishing, which left their real site unpublished and unpaid for. We made previews lock after ten days, with payment starting ten days after a site goes live.
 
 ### Teaching the AI to design
 
 ## Designs improved once I told the agents what not to do
 
-The first pipeline had 10 to 12 agents and builds took too long. We then merged their skills into four or five agents, one for each step of the order my agency worked in: research, niche, brand, prototype and website. One agent couldn't hold all of it, since every step needs its own instructions and checks. Each agent has a skill file describing its job and what good work looks like, and hands the next a short brief of what it decided and why.
+The first pipeline had 10 to 12 agents and builds took too long. We then merged their skills into four or five agents, one for each step of the order my agency worked in: research, niche, brand, prototype and website. A single agent couldn't hold every step's instructions and checks. I wrote each agent's skill file and the short brief it hands the next one, saying what it decided and why.
 
 We still keep a large library of reference sites and templates for the agents. The designs only started to improve, though, once I wrote down what each agent must never do, with different standards for a bakery and a law firm. Some of the rules:
 
@@ -79,18 +83,18 @@ We still keep a large library of reference sites and templates for the agents. T
 
 ## I moved one check from the AI judge to a fixed rule
 
-After each build, an AI judge scores screenshots on desktop and phone for how distinct, consistent and well made the site looks, and the weakest sections go back to be redone. Every agent change also ran against 20 test businesses with known facts, checked for design quality and for anything made up, and I decided what both the judge and the tests check.
+After each build, an AI judge scores desktop and phone screenshots for how distinct and well made the site looks, and sends the weakest sections back. Every agent change also ran against 20 test businesses with known facts, checked for design quality and for anything made up.
 
 The judge kept getting one thing wrong, which was whether the main heading on a photo could be read. It passed white text on a light photo and failed text that was fine, and across the 20 businesses its readability scores moved for no reason, which made the whole test set harder to trust. Contrast has a measurable standard in WCAG, so I took that check away from the judge and replaced it with a rule that measures real contrast, with a dark layer behind text on photos.
 
 ## What happened
 
-After the questions moved before the build, owners asked the chat for fewer changes and more of them reached a finished site. The preview lock lowered the share of owners who published, but it turned the ones who did into paying customers, and it's too early to say how many will keep paying.
+Both results I can tie to a decision come from our analytics board. Owners who answered the questions before the build asked the chat for fewer changes afterwards and reached a finished site faster than owners who had built from a single line. The preview lock lowered the share of owners who published, but the ones who did started paying the monthly fee to keep their site up, and it's too early to say how many will keep paying.
 
 ## What I'd take from it
 
 I set out to remove steps, but owners preferred the version that asked questions before building. My guess is that they wanted a say because the site would carry their name.
 
-Cost shaped the design more than I expected, because every studio edit costs the owner tokens, so four or five good questions up front saved owners more than any change we made inside the studio.
+Language is still a gap. A few owners prompted the WhatsApp bot in Hindi and got a working site, but once they reached the studio everything around the chat was in English. Until the studio speaks their language too, I wouldn't call Produsa a local-language product.
 
 If I rebuilt the judge, I'd go through its other scores and hand every one that can be measured to a rule, because readability only became reliable once a rule measured it.
