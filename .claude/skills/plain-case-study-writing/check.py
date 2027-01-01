@@ -21,6 +21,10 @@ PHRASES = [
     "imagine a world", "what if i told you", "this project taught me", "in conclusion",
 ]
 
+FILLER = ["just", "roughly", "really", "a lot", "very", "quite", "basically", "actually", "simply"]
+NARRATION = re.compile(r"(it didn't start this way|people didn't like it|only after that|after that,|at first,|in the end|my guess is|(^|[.!?]\s+)so i (added|moved|changed|took|made|built)|then you |you start by)", re.I)
+SECTION_MAX = 120
+
 TAIL = re.compile(r",\s+(making|ensuring|allowing|enabling|helping|giving|creating|letting)\s+\w+", re.I)
 NOT_BUT = re.compile(r"\b(it's|it is|this is) not (just )?[^.]{1,40}, (it's|it is)\b", re.I)
 X_NOT_Y = re.compile(r"\b\w+[^.,]{0,30}, not [a-z]+[^.]{0,30}\.", re.I)
@@ -64,8 +68,22 @@ def check(path):
             words = len(s.split())
             if words > 25:
                 flags.append((n, "long", f"{words} words: {s[:60]}..."))
+        for w in FILLER:
+            if re.search(r"\b" + re.escape(w) + r"\b", low):
+                flags.append((n, "filler", w))
+        m = NARRATION.search(line)
+        if m:
+            flags.append((n, "narration", m.group(0).strip()))
         if "[ASK" in line:
             flags.append((n, "ask", "open question for the author"))
+    sec_name, sec_start, words = None, 0, 0
+    for n, line in enumerate(lines + ["## END"], 1):
+        if line.startswith("#"):
+            if sec_name and words > SECTION_MAX:
+                flags.append((sec_start, "length", f"section '{sec_name[:40]}' is {words} words (max {SECTION_MAX})"))
+            sec_name, sec_start, words = (line.lstrip("# ").strip(), n, 0) if line.startswith("## ") else (None, n, 0)
+        elif sec_name and not line.lstrip().startswith(("- ", "*[")):
+            words += len(line.split())
     if x_not_y > 1:
         flags.append((0, "pattern", f"'X, not Y' used {x_not_y} times (keep to one)"))
     return flags

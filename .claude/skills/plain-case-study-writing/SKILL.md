@@ -53,6 +53,24 @@ These give copy away as generated even when every word is fine.
 | Describing the picture | "The screen shows a list of clubs with…" | Say why it looks that way, or what to notice. |
 | Emoji, decorative symbols, exclamation marks | | None in body copy. |
 
+## Say it once, decision first (no narration)
+
+Plain words are not enough. Copy can be free of AI phrasing and still read like a story told aloud: it warms up, walks through events in order, then repeats the point. Case studies are a designer's notes to another designer. Compress.
+
+- **Decision first.** The first sentence of a section states the decision or the finding. No scene-setting ("Before Produsa I ran…", "In the studio, the chat is on the left…").
+- **Four beats per decision:** heading (the decision), the problem with its evidence, what you did, what it cost or changed. About 50 to 90 words. Over 120 words means cut.
+- **No walkthroughs.** Don't narrate a flow step by step ("You start by… Then… Then… Only after that…"). Name the one choice that matters.
+- **No story beats.** Cut "It didn't start this way", "People didn't like it", "So I added…", "At first…", "In the end…". State the before and after in one or two sentences.
+- **Say it once.** If the setup makes the point, don't restate it in a closing line.
+- **No unasked reasons.** Drop "…on purpose, so that…" tails and "I could only do this because…" unless the reason is itself a decision.
+- **No filler:** just, roughly, really, a lot, very, quite, basically, actually, simply, say (as in "for, say, a bakery").
+- **Compress inventories.** Give the range and the count ("about 40 people, from homemakers to a corporate buyer"), not every item.
+- **Plain conclusions.** Not "My guess is that…". Say it, or cut it.
+
+> **Narrated (56 words):** You start by typing what you want. Produsa shows you what it's doing… Then it asks a few questions… Then you add anything you already have… Only after that does it open the studio.
+>
+> **Compressed (14 words):** Owners answer a few questions before the build starts, not after it.
+
 ## Case study shape
 
 Keep the reader's path short: a recruiter should get the story from the title, the facts box, the headings and the captions alone.
@@ -82,10 +100,11 @@ About 800 to 1,200 words per case study. Cut process narration first, then featu
 ## Process
 
 1. Write the draft from the author's facts only. Mark every gap with `[ASK: …]`.
-2. Run the checker: `python3 -I .claude/skills/plain-case-study-writing/check.py <file.md>`. Fix every flag or have a reason to keep it.
-3. Read the headings, captions and facts box alone. Do they tell the story?
-4. Read it aloud. Rewrite any sentence you stumble on.
-5. List every `[ASK: …]` and every claim you softened for the author to confirm. Don't publish until they have.
+2. Compress: decision first, say it once, no walkthroughs (see above).
+3. Run the checker: `python3 -I .claude/skills/plain-case-study-writing/check.py <file.md>`. Fix every flag or have a reason to keep it.
+4. Read the headings, captions and facts box alone. Do they tell the story?
+5. Read it aloud. Rewrite any sentence you stumble on.
+6. List every `[ASK: …]` and every claim you softened for the author to confirm. Don't publish until they have.
 
 ## Before and after
 
