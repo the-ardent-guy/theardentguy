@@ -243,3 +243,4 @@
 .cs-facts .is-constraints { grid-column: 1 / -1; }
 .cs-facts .is-constraints dd { max-width: 60rem; }
 .cs-todo { background: #FFF1B8; color: inherit; padding: 0 .2em; border-radius: 3px; }
+.cs-split .cs-fig:has(video) { max-width: 320px; }
