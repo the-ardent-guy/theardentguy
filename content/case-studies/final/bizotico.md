@@ -3,8 +3,9 @@
 Bizotico is a Bengaluru distributor with the Indian rights to more than 25 watch brands. I designed and built its own Shopify store, which still runs as The Timekeepers.
 
 - **Role:** I designed and built the whole Shopify store, led one graphic designer and worked with the marketing team on campaigns.
-- **Timeline:** 6 months, 2024, Bengaluru.
+- **Timeline:** 6 months, 2024, Bengaluru. [TODO: confirm the months]
 - **Platform:** Shopify, desktop and mobile.
+- **Constraints:** One graphic designer and me, on a Shopify theme the client had to run without a developer once I handed it over, for buyers who mostly expect to pay cash on delivery.
 - **Outcome:** In the May 2024 sale, the store made 7.85 times its ad spend and the average order nearly doubled. The marketing team ran the ads.
 
 Key decisions:
@@ -14,46 +15,52 @@ Key decisions:
 
 ## The same watches were cheaper on Amazon
 
-Bizotico's watches were also on Amazon and Myntra, often for less, and every marketplace sale cost margin. An earlier direct store never took off. The new one had to give buyers a reason to buy direct, and work on a phone. It also had to carry brands from under ₹5,000 to over ₹60,000 without cheapening the expensive ones.
+Bizotico's watches were also on Amazon and Myntra, often for less, and every sale there cost it margin. An earlier direct store had never become a real sales channel, so the new one had to give buyers a reason to buy from the distributor itself. It also had to hold brands from under ₹5,000 to over ₹60,000 without the expensive ones looking cheap. Most buyers would arrive on a phone and want cash on delivery, which carries a higher risk of returns.
+
+I started by mapping every product by movement, strap, style and price, and grouped the range into four price bands. A review of the marketplaces showed they win on price and delivery, and that they can't match what only a distributor has, which is its own warranty, servicing and direct pricing, so the store's pitch was built on those.
 
 ## The menu follows what customers asked
 
-Customers asked about movement, strap and budget. A keyword check on Indian watch searches put Swiss made, automatic, mechanical and quartz on top, so those became the four homepage categories. The menu filters by movement, strap and price.
+The questions customers brought to the shop were mostly about movement, strap and budget: is it automatic or quartz, leather or metal, and what can I get for my budget? A basic keyword check on what people in India type when they look for watches put Swiss made, automatic, mechanical and quartz on top, so those became the four categories on the homepage. The menu filters by movement, strap and price, and smaller labels sit under "Offbeat brands you wish you knew" so they don't crowd the top rows.
 
 ## Brands go first
 
-Buyers trust a distributor for its brands. The row under the banner shows partner logos, Earnshaw, Scuderia Ferrari, Nubeo and Roamer, because a logo is recognised faster than a product name.
+My reasoning was that buyers trust a distributor because of the brands it carries. The row right under the main banner shows partner logos for Earnshaw, Scuderia Ferrari, Nubeo and Roamer [TODO: confirm the brand list; the resume names Elie Saab, Obaku, Sprayground and Lee Cooper]. I used logos over product names because a buyer scanning the page on a phone recognises a logo from further away.
 
 ## Every page opens with the reasons to trust a new store
 
-Paying an unknown store for an expensive watch feels risky. Every page starts with cash on delivery, easy returns and a 2-year warranty, which a marketplace listing can't offer from the importer. Bizotico also backed a 5-year warranty on Obaku Ceramic, and I designed its registration flow.
+Paying a store nobody has heard of for an expensive watch feels risky, so every page starts with a bar for cash on delivery, easy returns and a 2-year warranty on anything bought on the site. A marketplace listing can't offer a warranty from the company that imported the watch, which made this the one thing Amazon couldn't copy. Bizotico also backed a 5-year warranty on Obaku Ceramic, and I designed that flow from the homepage block through to the registration a buyer completes once the watch arrives.
 
-The homepage shows years of Google reviews from the Bengaluru shop, with names and photos. Below them are the marketplaces Bizotico supplies, Amazon included. Naming Amazon reminds people it exists, but it was the quickest proof the watches are genuine.
+A new store has no reviews, but the Bengaluru shop had years of them on Google, so those went on the homepage with each reviewer's name and photo left in. Below them a partners block names Amazon, Flipkart, Myntra, Tata Cliq, Helios and Just In Time as places Bizotico already supplies. Naming Amazon on the store does remind people it exists, and I kept it anyway because it was the quickest proof that the watches were genuine. On-wrist videos and to-scale photos show the real size of each watch before anyone pays.
 
 ## WhatsApp sits right under Buy Now
 
-Questions came as people were about to pay. A WhatsApp button under Add to Cart and Buy Now opens a chat with a watch curator. The curator answers questions, sorts out problems and closes the order. Below it are the features and similar watches, so a buyer can switch without going back.
+Bizotico's team was fielding a steady stream of questions, and most came at the moment someone was about to pay [TODO: a real example or a weekly count]. I put a WhatsApp button directly under Add to Cart and Buy Now. It opens a chat with a watch curator, who answers the question and closes the order in the same thread. Below it are the watch's features and then similar watches, so a buyer who isn't sure can switch without going back to the catalogue.
 
 ## Three ways to bring buyers back
 
-Each one reached buyers again without paying for an ad.
+Each of these reached buyers again without paying for another ad.
 
-- **Tick Talks.** A journal of watch guides and advice that gave the store the voice of someone who knows watches.
-- **10% off the first order.** New visitors got it in exchange for their email address.
-- **The Private Drop List.** A WhatsApp group where members see new arrivals before anyone else.
+- **Tick Talks.** A journal of watch guides and advice, which gave the store the voice of someone who knows watches.
+- **First-order discount.** New visitors got 10% off their first order in exchange for an email address. [TODO: confirm whether this is the same 10% as the prepaid-order discount in the approved draft]
+- **The Private Drop List.** Members of this WhatsApp group see new arrivals before anyone else.
 
 ## The sale kept premium brands looking premium
 
-For the May 2024 sale I picked the watches and set each brand's discount. Fashion labels went deep. Premium brands stayed at 5% to 20% off, so they never looked like clearance. One ad template let one designer cover all 25+ brands, and every ad linked to the watch it showed.
+For the May 2024 sale I picked the watches and set the discount brand by brand. Fashion labels went deep, while premium brands stayed between 5% and 20% off because I didn't want a ₹60,000 watch to look like clearance stock. I made one ad template that worked for every brand, which let one designer produce ads for all 25+ of them, and every ad linked straight to the watch it showed. The ads look alike as a result, and we accepted that for speed and for recognition.
 
 ## What happened
 
-In May 2024 the marketing team spent about ₹53,000 on ads and the store made ₹4,16,131, about 7.85 times the spend. They ran the ads. I designed them, the pages they led to and the sale.
+The clearest result ties back to how the sale was priced. Orders held almost flat, 32 in May against 33 in April, while net sales went from ₹2,17,184 to ₹4,16,131. Nearly all of that growth came from a bigger average order, which moved from about ₹6,600 to about ₹13,000. My reading is that holding premium brands near full price kept buyers looking at them instead of at the deeply discounted fashion labels [TODO: share of May sales from premium brands, to back this up].
 
-Orders held at 32 against April's 33, but sales rose 92%. The average order went from about ₹6,600 to about ₹13,000.
+On the product page, [TODO: share of orders that came through the WhatsApp button] of orders went through a curator. The email offer brought in [TODO: number] sign-ups, and [TODO: number] buyers came back for a second order.
 
-The client adds brands without a developer. The store still runs as The Timekeepers, with a new name, a new main colour and some brands changed, on the structure I built.
+Because every part of the store maps to a Shopify theme section, adding a brand takes a collection and a banner, and the client has added brands without a developer. The store still runs as The Timekeepers, with a new name, a new main colour and some brands changed, on the structure I built.
 
 ## What I'd do differently
 
-Set fixed layouts for premium and fashion brands from day one. Leading with brands worked, but every new brand needed its own row and banner.
+I'd set fixed layouts for premium and fashion brands from day one. Leading with brands worked, but every new brand needed its own row and banner, and that setup had to be repeated each time.
+
+I'd also track the WhatsApp channel from the start with a tagged link, because I can't show how many orders it closed. [TODO: confirm whether this was tracked]
+
+The question I still can't answer is whether the warranty and the curator were worth a higher price when the same watch was cheaper on Amazon, and comparing direct and marketplace sales of the same models is how I'd find out.
