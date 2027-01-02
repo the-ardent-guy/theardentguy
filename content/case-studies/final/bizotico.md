@@ -6,7 +6,7 @@ Bizotico is a Bengaluru distributor with the Indian rights to more than 25 watch
 - **Timeline:** About six to seven months in 2024, Bengaluru.
 - **Platform:** Shopify, desktop and mobile.
 - **Constraints:** One graphic designer and me, on a Shopify theme the client had to run without a developer once I handed it over, for buyers who mostly expect to pay cash on delivery.
-- **Outcome:** In the May 2024 sale, the store made 7.85 times its ad spend, and net sales nearly doubled on the same number of orders as returns fell. The marketing team ran the ads.
+- **Outcome:** In the May 2024 sale, the store made 7.85 times its ad spend, and net sales nearly doubled on the same number of orders, because returns fell by 85%. The marketing team ran the ads.
 
 Key decisions:
 - Opened every page with cash on delivery, returns and a 2-year warranty.
@@ -55,6 +55,8 @@ We never matched Amazon's prices. Outside sales the store held a fair margin at 
 
 Orders held flat in May, 32 against 33 in April, and gross sales were about the same, ₹4.94 lakh against ₹5.20 lakh. What changed was returns, which fell from ₹2.61 lakh to ₹38,500, so net sales went from ₹2,17,184 to ₹4,16,131. With ₹53,000 spent on ads, the store made 7.85 times its ad spend.
 
+We put the drop in returns down to three changes in this case study. Buyers could ask the curator their doubts before paying, cash on delivery stopped at ₹30,000, and product pages showed real photos and on-wrist videos, so fewer watches arrived looking different from what the buyer expected.
+
 Before discounts and returns, the average order stayed at about ₹15,000 in both months, so the sale didn't pull order value down. That's where holding brands like Earnshaw, Roamer and Enicar near full price shows, and some of those high-value orders came from tier 2 and tier 3 cities.
 
 The store still runs as The Timekeepers, with a new name, a new main colour and the structure I built. Since I left, four or five brands have gone and three have come in, each added as a collection and a banner.
@@ -64,5 +66,7 @@ The store still runs as The Timekeepers, with a new name, a new main colour and 
 I'd set fixed layouts for premium and fashion brands from day one. Leading with brands worked, but every new brand needed its own row and banner, and that setup had to be repeated each time.
 
 I'd also tag the WhatsApp channel from the start. The curator sent buyers back to checkout on the site, so no order was ever marked as coming from a chat, and I can't show what the channel was worth. A tagged link in each reply would have answered that.
+
+The three changes that cut returns went live close together, so I can't say how much each one did. Next time I'd stagger them by a week or two to see which mattered most.
 
 The question I still can't answer is whether the warranty and the curator were worth a higher price when the same watch was cheaper on Amazon, and comparing direct and marketplace sales of the same models is how I'd find out.
