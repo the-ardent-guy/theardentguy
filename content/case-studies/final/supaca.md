@@ -1,12 +1,12 @@
 # An app where every member is verified
 
-Supaca is an app where verified supercar owners in India join clubs and sign up for drives with the car they're bringing. I designed its structure and interface between 2023 and the end of 2024, and worked with the developers when it was finally built and launched in 2026.
+Supaca is an app where verified supercar owners in India join clubs, sign up for drives with the car they're bringing, and trade parts and cars among themselves. I designed its structure and interface between 2023 and the end of 2024, and worked with the developers when it was finally built and launched in 2026.
 
 - **Role:** Lead UI/UX designer. I designed the information architecture and the interface, which covered what goes where, the sign-up for each kind of user, the club dashboard and the event pages, and I made the call to cut five kinds of user to three.
 - **Team:** One person on outreach and onboarding, me, a graphic designer and two developers.
 - **Timeline:** Designed from 2023 to the end of 2024. The project paused, then was built and launched in 2026, when I worked with the developers.
 - **Constraints:** The design waited more than a year for two developers to build it, and only people who own a supercar or run a club could join, so the pool was small.
-- **Outcome:** By December 2026, about 25 of the 80+ owners invited were active, and 3 to 4 real events ran through the app.
+- **Outcome:** By December 2026, about 80 owners had been verified and more than 10 clubs had joined. Three drives ran through the app, with about 30 RSVPs.
 - **Live:** [supaca.club](https://supaca.club)
 
 Key decisions:
@@ -18,15 +18,15 @@ Key decisions:
 
 Supercar owners in India already had clubs, but nothing had been built for them, so each club ran on scattered WhatsApp groups and drives were organised through forwarded messages. Nobody could check who owned which car, which meant expensive cars changed hands on trust alone. Many of those cars sat parked for weeks.
 
-## We spoke to 30 to 40 owners
+## We spoke to 30 owners
 
-I was creative director and visual lead at Boit Club, a supercar club, so I spent much of my time with owners and organisers, and our members were open with us about what annoyed them. The graphic designer and I spoke to 30 to 40 owners [TODO: exact count and method], and I mapped the four ways existing clubs decide who gets in: open, private, referral-only and women-only.
+I was creative director and visual lead at Boit Club, a supercar club, and owners often dropped by our office, so we already knew many of them and heard what annoyed them. For Supaca the graphic designer and I wrote a questionnaire and ran short, informal interviews with 30 owners, booked around their time. I also mapped the four ways existing clubs decide who gets in: open, private, referral-only and women-only.
 
-We turned the conversations into five archetypes and checked each screen against them. They ranged from Xavier, a collector who wants the rarest cars without hassle, to Nico, who wants a strong badge at a fair price and fears buying a damaged car. Bharath flips cars and wants to sell quietly because everyone knows his collection, and Sameer is a CEO who can finally afford a supercar but is new to the scene. I sketched the main flows on paper and tested grey wireframes with owners before any visual design [TODO: what the wireframe tests changed].
+We turned the conversations into five archetypes and checked each screen against them. They ranged from Xavier, a collector who wants the rarest cars without hassle, to Nico, who wants a strong badge at a fair price and fears buying a damaged car. Bharath flips cars and wants to sell quietly because everyone knows his collection, and Sameer is a CEO who can finally afford a supercar but is new to the scene. I sketched the main flows on paper and drew grey wireframes before any visual design.
 
 What owners told us:
 
-- **Status among peers.** All five archetypes wanted to stand out among other owners, and for four of them other people's opinions shaped what they did. [TODO: one owner quote on this]
+- **Status among peers.** Owners described a kind of class system, where the car you own decides where you stand, and all five archetypes wanted to stand out within it. They were careful about it too, wanting other owners to know them while staying private outside the scene.
 - **Trust.** Bharath avoided dealers and agents, and both he and Sameer named trust as what decides a purchase.
 - **Privacy.** Sellers like Bharath wanted to sell without the scene finding out, and owners wanted to meet other owners rather than an audience.
 - **Drives.** Events were where Bharath networked and where Sameer hoped to learn the lifestyle. Members also asked for a way to keep the group together on the road.
@@ -34,19 +34,21 @@ What owners told us:
 
 ## I cut five kinds of user down to three
 
-The first plan had five ways in, for explorers, enthusiasts, owners, club owners and partners, each with its own price. With explorers and enthusiasts in, a social wall would have filled with spotters and fans, which owners told us they didn't want. I kept owner, club owner and vendor, and only the first two can join today [TODO: how the marketplace will work for vendors]. Growth is slower because most Indians who love supercars will never own one. In return, everyone a member meets owns a car or runs a club, which is why an owner would join.
+The first plan had five ways in, for explorers, enthusiasts, owners, club owners and partners, each with its own price. Explorers and enthusiasts would have scrolled through past drives and their photos without taking part. Owners had told us they wanted a space of their own, and a feed watched by fans would have cost them the privacy they cared about, so I cut both. I kept owner, club owner and vendor. Growth is slower because most Indians who love supercars will never own one. In return, everyone a member meets owns a car or runs a club, which is why an owner would join.
+
+Vendors aren't built yet, so the marketplace went live for owners alone. They use it to list parts, spare stock and their own cars, which suits sellers like Bharath, who want to sell without the wider scene watching.
 
 ## Each kind of user gets a different sign-up
 
-Sign-up asks which kind of user someone is and changes the form to match, so an owner never sees a GST field.
+Sign-up asks whether someone owns a car or runs a club and changes the form to match, so an owner never sees a GST field.
 
-- **Owners** add their car and upload its registration certificate (RC) and insurance, and the app stays locked until a person has checked them [TODO: who checks, and how long it takes]. The upload screen says the RC is private and used only to verify ownership.
+- **Owners** add their car and upload its registration certificate (RC) and insurance, and the app stays locked until an admin has checked them, which usually takes a day. The upload screen says the RC is private and used only to verify ownership.
 - **Club owners** add their club with proof that it's real, such as a GST number or the club's Instagram. A car is optional, because plenty of clubs we looked at are run by people who don't own a supercar.
-- **Vendors** fill in their business details and never see a question about a car.
+- **Invites** come only from owners, so most new members arrive already vouched for by someone in the app before their papers are checked.
 
 ## Club owners run their club from their own profile
 
-Many club owners also own a supercar, and two accounts would have split their time, so I put the club dashboard inside their own profile. A "You run a club" card opens it, and from there they manage members, events, settings and offers. They can start a club or claim an existing one, which our admins approve, and different clubs get different features [TODO: what decides which features a club gets]. Their owner badge shows under the club's badge, so members can see that the organiser owns a car too.
+Many club owners also own a supercar, and two accounts would have split their time, so I put the club dashboard inside their own profile. A "You run a club" card opens it, and from there they manage members, events, settings and offers. They can start a club or claim an existing one, which our admins approve. Their owner badge shows under the club's badge, so members can see that the organiser owns a car too.
 
 ## Home opens on the next drive
 
@@ -54,7 +56,7 @@ Drives were what the owners we spoke to came back for, so Home opens on a member
 
 ## The event page asks which car a member is bringing
 
-When members RSVP they pick the car they're bringing, and the "Who's coming" list shows each person with a verified badge and a colour tag for their car's brand. Every archetype cared about standing out among peers, and this list is where owners see each other before a drive. For someone new like Sameer it's also the easiest way in. A club can make an event open to everyone or to members only. Members had asked for a way to stay together on the road, so during a drive everyone who RSVP'd shows on a live map with their speed [TODO: who can see the live map, and whether it shipped in 2026].
+When members RSVP they pick the car they're bringing, and the "Who's coming" list shows each person with a verified badge and a colour tag for their car's brand. Every archetype cared about standing out among peers, and this list is where owners see each other before a drive. For someone new like Sameer it's also the easiest way in. A club can make an event open to everyone or to members only. Members had asked for a way to stay together on the road, and in the 2026 build our engineers added a live map for it: when the club owner running a drive switches it on, up to about 15 owners on that drive see each other and their speed.
 
 ## Nobody gets put in a club they didn't pick
 
@@ -66,14 +68,16 @@ Early on I flagged that an empty app looks dead, and that the risk was higher fo
 
 ## What happened
 
-When the developers built the app in 2026 I worked with them through the build [TODO: what changed between the 2024 design and the 2026 build]. On the club side, we invited more than 10 clubs, and more than 10 have registered on their own [TODO: how many we never invited], which is what letting clubs start or claim themselves was for.
+About 80 owners have been verified, and three drives have run through the app with about 30 RSVPs between them. Nearly every owner who signed up uploaded their papers, and because only owners can invite, most arrived through someone already inside.
 
-The RSVP flow carried [TODO: exact number] events, with [TODO: number] sign-ups. On verification, [TODO: number] owners uploaded papers and [TODO: number] were approved, with a usual wait of [TODO: time]. The first 100 verified owners get their first year free [TODO: price after the free year].
+We contacted seven or eight clubs ourselves, and those clubs invited two more, which is what letting clubs start or claim their own page was for. The 2026 build followed the structure and interface from 2024, and I worked with the developers while they built it.
 
 ## What I'd do differently
 
-Checking every car by hand keeps the app honest but slows who gets in, and about 25 of the 80+ owners we invited are active [TODO: definition of active]. Before changing the check I'd find out whether the rest stalled while waiting for verification or lost interest after getting in, since each needs a different fix.
+Owners first saw the design inside the finished app. The design then sat for more than a year before the build, so putting the grey wireframes in front of five or six owners during that time would have cost little and caught problems before any code was written.
+
+About 80 owners are verified, but the three drives drew about 30 RSVPs, and many owners open the app mainly to see what's coming up. Before adding features I'd find out what turns a look at the drive list into an RSVP.
 
 I'd also keep a tally of how many owners said each thing. The archetypes were easy to design against, but when I explain a decision now I can point to Bharath and can't point to a count.
 
-The empty states need more work. We ruled out faking activity, so a new club with two members and no drives has to look like it's starting, and with about 25 active owners across more than 10 clubs, I expect that is the screen many members see.
+The empty states need more work. We ruled out faking activity, so a new club with two members and no drives has to look like it's starting, and with more than 10 clubs and three drives so far, I expect that is the screen many members see.
