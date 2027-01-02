@@ -50,12 +50,12 @@ The mould close-ups from the old site came out. In their place went claims a len
 
 The site launched on vistlabs.com as the client's main site and is still the one live there, and the founders use it when they talk to customers. I handed over the positioning framework, a sitemap of 6 sections and 12 sub-pages, wireframes, the design language and the built site itself.
 
-I can't yet tie a result to a specific decision, because nothing was measured on the old site before launch. The numbers that would show whether the repositioning worked are [TODO: banking or lender conversations that went ahead after launch] and [TODO: consultation requests through the new service pages since launch]. [TODO: a line from the founders on how banks or customers responded, if they gave one]
+I can't tie a result to a specific decision, because nothing was measured on the old site before launch and no bank or lead numbers have been tracked since. This case study argues for its decisions rather than proving them, and the first lesson below is how I'd change that.
 
 ## What I'd do differently
 
 I'd measure the old site first. A week of lead numbers before launch would have shown whether the repositioning worked, where today I can argue for it but can't show it.
 
-I'd also put the new homepage in front of at least one of VIST's bankers before launch. I wrote the bank-safe wording from the FinCEN guidance and from what the founders told me about their banks, and hearing a lender read it would have tested the central idea of the project directly. [TODO: confirm no banker reviewed it]
+I'd also put the new homepage in front of at least one of VIST's bankers before launch. I wrote the bank-safe wording from the FinCEN guidance and from what the founders told me about their banks, and hearing a lender read it would have tested the central idea of the project directly.
 
 The search trade-off is the part I'd revisit first. Keeping cannabis off the homepage hands "cannabis decontamination" traffic to the deeper pages, and for a company that still needs growers to find it, that deserves a second look once the bank relationships are secure.
